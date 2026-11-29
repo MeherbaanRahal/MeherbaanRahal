@@ -4,7 +4,7 @@ Computer Science Student at UIC | C++ Programming | Aspiring Software Engineer
 
 ## About Me
 
-I am a Computer Science student at the University of Illinois Chicago with an interest in software engineering and problem-solving. Through my coursework, I have gained experience in C++ programming, data structures, algorithms, and object-oriented programming. I enjoy working on projects that allow me to apply what I learn in class to real-world problems. My goal is to continue developing my technical skills and gain practical experience in software development.
+I am a Computer Science student at the University of Illinois Chicago with an interest in software engineering and problem-solving. Through my coursework, I have gained experience in C++ programming, data structures, algorithms, and object-oriented programming. I enjoy working on projects that let me to use what I learn in class to real-world problems. My goal is to keep on  developing my  skills and gain  experience in software development.
 
 ## Technical Skills
 
