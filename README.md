@@ -16,10 +16,10 @@ I am a Computer Science student at the University of Illinois Chicago with an in
 
 ## My Projects
 
-### 1. UIC Campus Navigation System
+### 1. [UIC Campus Navigation System](https://github.com/MeherbaanRahal/Campus-Navigation)
 
 A navigation application that uses OpenStreetMap data and Dijkstra's algorithm to find the shortest walking paths between buildings on the UIC campus.
 
-### 2. Song Lyrics Search Engine
+### 2. [Song Lyrics Search Engine](https://github.com/MeherbaanRahal/Song-Lyrics-Search-Engine)
 
 A C++ search engine that uses maps, sets, and inverted indexing to allow users to find songs based on keywords in their lyrics.
